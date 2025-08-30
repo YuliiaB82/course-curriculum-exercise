@@ -1,0 +1,197 @@
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1, h2, h3, h4,
+button, input, label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input, button,
+textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+body{
+    font-family: "Bai Jamjuree", sans-serif;
+    font-weight: 400;
+    font-style: 18px;
+    text-align: center;
+    color: hsl(210, 10%, 33%);
+    background-image: url('images/bg-header-desktop.png');
+    background-repeat: no-repeat;
+}
+section{
+    padding: 20px;
+}
+p{
+    padding: 0 20px;
+    color: hsl(201, 11%, 66%);
+}
+h3 {
+  padding: 0 20px;
+}
+header {
+  padding-top: 60px;
+}
+header img {
+        width: 10%;
+        margin:  0 auto;
+    }
+section {
+    padding: 20px;
+}
+button{
+    color: white ;
+    padding: 12px 26px;
+    border-radius: 24px;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    border: none;
+    margin: 30px;
+    cursor: pointer;
+}
+ul {
+    display: flex;
+    margin-left: 0;
+    padding-left: 0;
+    list-style: none;
+}
+li {
+    list-style-type:none;
+    gap: 20px;
+    flex: 1;
+    padding: 10px;
+    margin: 10px 0;
+}
+footer{
+    background-color: hsl(0, 3%, 94%);
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    place-items: center;
+    margin-top: 40px;
+}
+a {
+    font-size: xx-large;
+    margin: 10px;
+}
+.IOS {
+    background-color: hsl(171, 66%, 44%);
+}
+.Mac {
+    background-color: hsl(233, 100%, 69%);
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    justify-self: start; 
+}
+.features-text {
+    padding: 20px;
+    text-align: left;
+}
+.footer-logo img {
+    width: 40%;
+}
+.icons {
+    background-color: hsl(0, 3%, 94%);
+}
+@media screen and (max-width: 375px) {
+    body {
+        background-image: url('images/bg-header-mobile.png');
+        background-repeat: no-repeat;
+        }
+  }
+@media screen and (max-width: 768px) {
+    header img {
+        width: 20%;
+    }
+    button {
+        width: 90%;
+    }
+    .container , footer {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    ul {
+        flex-direction: column;
+    }
+    footer {
+        padding: 40px 0px;
+    }
+    .partners  img{
+        width: 40%;
+        margin: 0 auto;
+    }
+    .footer-logo img {
+        width: 60%;
+        margin: 0 auto;
+    }
+    .footer-links {
+        padding: 0;
+        margin: 0;
+        gap: 5x
+    }
+  }
